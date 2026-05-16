@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.ipynb_checkpoints/
+.env
+.venv/
+env/
+venv/
+.DS_Store
+Thumbs.db
+
+# Data and generated outputs
+data/raw/*.csv
+results/**
+figures/**
+models/**
+!results/.gitkeep
+!figures/.gitkeep
+!models/.gitkeep

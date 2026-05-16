@@ -1,0 +1,18 @@
+name: qsar-bioactivity
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scikit-learn
+  - scipy
+  - matplotlib
+  - seaborn
+  - joblib
+  - rdkit
+  - pip
+  - pip:
+      - lightgbm
+      - xgboost
+      - catboost
